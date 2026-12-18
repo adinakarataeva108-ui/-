@@ -1,0 +1,9 @@
+wedding-invitation/
+│
+├── index.html
+├── music.mp3
+│
+└── images/
+    ├── envelope.jpg
+    ├── couple1.jpg
+    └── couple2.jpg
